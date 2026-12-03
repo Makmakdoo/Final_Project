@@ -99,7 +99,7 @@
             display: inline-block;
             width: 50px;
             margin: 3px;
-            padding: 7x 0;
+            padding: 7px 0;
             border: none;
             border-radius: 10px;
             background: #B6E2E9;
@@ -196,8 +196,11 @@
         @font-face {
             font-family: "Happy Serif";
             src: url(Fonts/Happy\ Serif.ttf);
+        }
+
+        @font-face{
             font-family: "Pixels";
-             src: url(Fonts/Pixelta.ttf);
+            src: url(Fonts/Pixelta.ttf);
         }
 
         @keyframes dreaming{
@@ -208,9 +211,11 @@
 
             40%, 70% {
                 opacity: 1;
-                filter: blur(0);s
+                filter: blur(0);
             }
         }
+
+        
 
     </style>
 </head>
@@ -233,6 +238,7 @@
             </text>
 
         </svg>
+    </div>
 
     <div class="arrow">
        
@@ -283,7 +289,7 @@
             document.getElementById("loading").style.display = "flex";
 
             setTimeout(function() {
-                window.location.href = "portfolio(1).html";
+                window.location.href = "about.html";
             }, 6000);
         }
         window.addEventListener("pageshow", function() {

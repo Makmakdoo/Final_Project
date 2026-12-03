@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <title>DesolocM_BSIT2C</title>
+    <style>
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        /*about*/
+        header{
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            position: fixed;
+            bottom: 20px;
+            left: 51%;
+            width: 100%;
+            transform: translateX(-50%);
+            z-index: 1000 ;
+        }
+
+        nav{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 200px;
+        }
+        
+        nav a{
+            color: rgb(255, 255, 255);
+            font-weight: 1000;
+            text-decoration: none;
+            padding: 12px 18px;
+            display: inline-block;
+            font-family: 'Grape', 'Serif';
+            font-size:x-large;
+            text-shadow: 1px 1px 10px rgb(255, 255, 255);
+            animation: wave 3.7s ease-in-out infinite;
+            -webkit-text-stroke: 0.1px rgb(148, 148, 148);
+        }
+
+        nav a:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        nav a:nth-child(2) {
+            animation-delay: 0.15s;
+        }
+
+        nav a:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        nav a:nth-child(4) {
+            animation-delay: 0.45s;
+        }
+
+        nav a:nth-child(5) {
+            animation-delay: 0.6s;
+        }
+
+        .about-container {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            padding: 20px 40px 80px;
+            gap: 50px;
+            box-sizing: border-box;
+        }
+
+        .about-text {
+            width: 45%;
+            color: rgb(243, 232, 216);
+            font-family: 'Pixels', serif;
+            text-shadow: 0 0 10px rgb(255, 255, 255);
+            -webkit-text-stroke: 0.1px rgb(148, 148, 148);
+        }
+
+        .about-text h1 {
+            font-family: 'Pixels', serif;
+            font-size: 50px;
+            text-shadow: 0 0 10px rgb(255, 255, 255);
+            -webkit-text-stroke: 0.1px rgb(148, 148, 148);
+            transform: translateY(30px);
+        }
+
+        .about-text p {
+            font-size: 18px;
+            line-height: 1.8;
+            font-family: 'Pixels', serif;
+            text-shadow: 0 0 10px rgb(255, 255, 255);
+            -webkit-text-stroke: 0.1px rgb(148, 148, 148);
+            font-size: 22px;
+            margin-left:  40px;
+            transform: translateY(-40px);
+        }
+
+        .about-photo {
+            width: 300px;
+            padding: 15px 15px 20px;
+            background: rgb(49, 91, 82);
+            border: 2px solid rgb(37, 70, 63);
+            transform: rotate(3deg);
+            box-shadow: 0 5px 20px rgb(58, 108, 98);
+        }
+
+        .about-photo img {
+            width: 100%;
+            display: block;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        section {
+            min-height: 100vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .about-container{
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            padding: 40px;
+            gap: 50px;
+        }
+
+        section {
+            min-height: 100vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* About Me BG*/
+        .about-section {
+            background-image: url("Photos/4.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            isolation: isolate;
+        }
+
+        .about-section::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.2);
+            z-index: -1;
+        }
+
+        .socials {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-top: 15px;
+        }
+
+        .socials a {
+            color: rgb(134, 215, 197);
+            font-size: 24px;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .socials a:hover {
+            transform: translateY(-5px);
+            color: rgb(255, 255, 255);
+        }
+
+        /*Educ*/
+
+        .deep{
+            font-family: 'Grape', serif;
+            font-size: 20px;
+        }
+
+        .educpage {
+            width: 100%;
+            position: relative;
+            background-image: url("Photos/5.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .deep {
+            width: 100%;
+            text-align: center;
+            padding-top: 70px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .deep h1 {
+            font-family: 'Grape', sans-serif;
+            font-size: 100px;
+            color: rgb(255, 255, 255);
+            margin: 0;
+            text-shadow: 0 0 12px rgb(202, 0, 0);
+        }
+
+        .memories{
+            min-height: 100vh;
+            width: 100%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            overflow: hidden;
+
+            opacity: 0.12;
+            transform: scale(0.96);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .memories.is-active{
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .heading{
+            text-align: center;
+            color: rgb(255, 255, 255);
+            z-index: 2;
+            text-shadow: 0 0 12px rgb(202, 0, 0);
+        }
+
+        .heading span{
+            font-family: 'Grape', serif;
+            font-size: 50px;
+        }
+
+        .heading h1{
+            font-family: 'Happy', serif;
+            font-size: 100px;
+            margin: 15px 0;
+        }
+
+        .heading p{
+            font-family: 'Grape', serif;
+            font-size: 50px;
+        }
+
+        .photo{
+            position: absolute;
+            width: 230px;
+            height: 280px;
+            object-fit: cover;
+            padding: 10px 10px 35px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 8px 25px rgb(133, 1, 1);
+            transition: transform .5s ease;
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .photo1{
+             top: 18%;
+            left: 10%;
+            transform: rotate(-8deg);
+        }
+
+        .photo2{
+            bottom: 15%;
+            right: 10%;
+            transform: rotate(8deg);
+            animation-delay: 1.5s;
+        }
+
+        .photo:hover{
+            transform: rotate(0deg) scale(1.08);
+            z-index: 5;
+        }
+
+        /*Language&Tools*/
+
+        .skills {
+            min-height: 100vh;
+            padding: 80px 0;
+            box-sizing: border-box;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 25px;
+            position: relative;
+            background-image: url("Photos/2.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .skillheading h1{
+            text-align: center;
+            color: rgb(125, 107, 110);
+            font-family: 'Grape', serif;
+            font-size: 100px;
+            margin: 15px 0;
+            text-shadow: 0 0 15px rgb(255, 255, 255);
+        }
+
+
+        .cont{
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .conttrack {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: max-content;
+            gap: 20px;
+            animation: scrollSkills 25s linear infinite;
+        }
+
+        .contreverse .conttrack{
+            animation-direction: reverse;
+        }
+
+        .cont:hover .conttrack{
+            animation-play-state: paused;
+        }
+
+        .skill{
+            display: inline-flex;
+            flex: 0 0 auto;
+            align-items: center;
+            justify-content: flex;
+            gap: 12px;
+            width:fit-content;
+            padding: 12px 20px;
+            background: rgba(194, 178, 201);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 10px;
+            color:rgb(125, 107, 110);
+            white-space: nowrap;
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            transition: 0.3s ease;
+            box-shadow: 0 8px 25px rgb(255, 228, 221);
+        }
+
+        .skill i {
+            font-size: 20px;
+        }
+
+        /*Animations*/
+        @keyframes scrollSkills {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                translate: 0 0;
+            }
+            50% {
+                translate: 0 -15px;
+            }
+        }
+
+        @keyframes wave{
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            25% {
+                transform: translateY(-10px);
+            }
+
+            50% {
+                transform: translateY(0);
+            }
+
+            75% {
+                transform: translateY(10px);
+            }
+        }
+
+        /*Fonts*/
+        @font-face {
+            font-family: "Grape";
+            src: url(Fonts/GrapeSoda.ttf);
+        }
+
+        @font-face {
+            font-family: "Happy";
+            src: url(Fonts/Happy\ Serif.ttf);
+        }
+
+        @font-face {
+            font-family: "Pixels";
+            src: url(Fonts/KiwiSoda.ttf);
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav> 
+
+            <a href= "portfolio.html">HOME</a>
+
+            <a href= "#about">ABOUT</a>
+
+            <a href= "#education">EDUCATION</a>
+
+            <a href= "#projects">PROJECTS</a>
+
+            <a href= "#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <div class="about-page" id="about">
+
+        <section class="about-section">
+            <div class="about-container">
+                <div class="about-text">
+                    <h1 style="font-family:'Pixels'; font-size: 45px;">Hello, I'm</h1>
+                    <h2 style="font-size: 70px;">Mackenzie Desoloc</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet. Ut quaerat vero et voluptatem voluptas aut quis voluptates. Aut ullam iusto non molestiae similique eum animi autem et itaque fugiat ut alias officiis qui nisi cupiditate aut eveniet rerum. Ut dolor unde ab mollitia placeat ex ipsa explicabo sit adipisci neque aut omnis dolorem qui sequi quod. Ut consectetur perferendis aut corrupti dolorum sit explicabo quia sit enim omnis est voluptatibus rerum. 
+                    </p>
+                </div>
+
+
+                    <div class="about-photo">
+                        <img src="Photos/profile.png">
+
+                        <div class="socials">
+                            <a href="https://www.instagram.com/makinsiiii?knvt=MW8wOTJxcjJ0d3B5bA=="><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/mackenzie.desuloc"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="https://github.com/Makmakdoo"><i class="fa-brands fa-github"></i></a>
+                            <a href="tel:+69310219061"><i class="fa-solid fa-phone"></i></a>
+                            <a href="mailto:mackenzie.desoloc@cvsu.edu.ph"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+
+                    </div>
+
+                </div>
+        </section>
+    </div>
+
+        <!-- Education -->
+    <section class="educpage" id="education">
+         
+        <div class="deep">
+            <h1> Diving Deeper into the Dream</h1>
+        </div>
+
+        <div class="memories">
+
+            <div class="heading">
+                <span>CHAPTER 01 -- 2014 - 2019</span>
+                <h1> Elementary </h1>
+                <p> Sta. Cruz Elementary <br> School</p>
+            </div>
+
+            <img class="photo photo1" src="Photos/profile.png" alt="Elementary Days">
+            <img class="photo photo2" src="Photos/profile.png" alt="Elementary Days">
+
+        </div>
+
+        <div class="memories">
+
+            <div class="heading">
+                <span>CHAPTER 02 -- 2019 - 2023</span>
+                <h1> Junior High School </h1>
+                <p> Dasmarinas West National <br> High School </p>
+            </div>
+
+            <img class="photo photo1" src="Photos/profile.png" alt="Highschook Days">
+            <img class="photo photo2" src="Photos/profile.png" alt="Highschool Days">
+
+        </div>
+
+        <div class="memories">
+
+            <div class="heading">
+                <span>CHAPTER 03 -- 2023 - 2025</span>
+                <h1> Senior High School </h1>
+                <p> Emilio Aguinaldo College <br> Cavite </p>
+            </div>
+
+            <img class="photo photo1" src="Photos/profile.png" alt="SHS Days">
+            <img class="photo photo2" src="Photos/profile.png" alt="SHS Days">
+
+        </div>
+
+        <div class="memories">
+
+            <div class="heading">
+                <span>CHAPTER 04 -- 2025 - Present</span>
+                <h1> College </h1>
+                <p> Cavite State University <br> Silang Campus</p>
+            </div>
+
+            <img class="photo photo1" src="Photos/profile.png" alt="Elementary Days">
+            <img class="photo photo2" src="Photos/profile.png" alt="Elementary Days">
+
+        </div>
+
+    </section>
+
+    <!-- Project: Tools & Language -->
+
+    <section class="skills" id="projects">
+        <div class="skillheading">
+            <h1> Things I Know </h1>
+        </div>
+
+
+        <div class="category">
+
+            <div class="cont">
+                <div class="conttrack">
+                    <div class="skill"> <i class="devicon-csharp-plain colored"></i> <span> C# </span> </div>
+                    <div class="skill"> <i class="devicon-cplusplus-plain colored"></i> <span> C++ </span> </div>
+                    <div class="skill"> <i class="devicon-java-plain colored"></i> <span> Java </span> </div>
+                    <div class="skill"> <i class="devicon-html5-plain colored"></i> <span> HTML </span> </div>
+                    <div class="skill"> <i class="devicon-css3-plain colored"></i> <span> CSS </span> </div>
+                    <div class="skill"> <i class="devicon-javascript-plain colored"></i> <span> JavaScript </span></div>
+                    <div class="skill"> <i class="devicon-mysql-plain colored"></i> <span> MySQL </span> </div>
+                    <div class="skill"> <i class="devicon-microsoftsqlserver-plain colored"></i> <span> SQL </span> </div>
+                    <div class="skill"> <i class="devicon-mariadb-plain colored"></i> <span> MariaDB </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> English </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> Tagalog </span> </div>
+
+                    <div class="skill"> <i class="devicon-csharp-plain colored"></i> <span> C# </span> </div>
+                    <div class="skill"> <i class="devicon-cplusplus-plain colored"></i> <span> C++ </span> </div>
+                    <div class="skill"> <i class="devicon-java-plain colored"></i> <span> Java </span> </div>
+                    <div class="skill"> <i class="devicon-html5-plain colored"></i> <span> HTML </span> </div>
+                    <div class="skill"> <i class="devicon-css3-plain colored"></i> <span> CSS </span> </div>
+                    <div class="skill"> <i class="devicon-javascript-plain colored"></i> <span> JavaScript </span></div>
+                    <div class="skill"> <i class="devicon-mysql-plain colored"></i> <span> MySQL </span> </div>
+                    <div class="skill"> <i class="devicon-microsoftsqlserver-plain colored"></i> <span> SQL </span> </div>
+                    <div class="skill"> <i class="devicon-mariadb-plain colored"></i> <span> MariaDB </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> English </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> Tagalog </span> </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="category">
+            <div class="contreverse">
+                <div class="conttrack">
+
+                    <div class="skill"> <i class="fa-solid fa-code"></i> <span> Dev-C++ </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-laptop-code"></i> <span> Netbeans </span> </div>
+                    <div class="skill"> <i class="devicon-vscode-plain colored"></i> <span> VS Code </span> </div>
+                    <div class="skill"> <i class="devicon-visualstudio-plain colored"></i> <span> Visual Studio </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-microchip"></i> <span> TinkerCad </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-server"></i> <span> XAMPP </span> </div>
+                    <div class="skill"> <i class="fa-brands fa-github"></i> <span> Github </span> </div>
+                    
+                    <div class="skill"> <i class="fa-solid fa-code"></i> <span> Dev-C++ </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-laptop-code"></i> <span> Netbeans </span> </div>
+                    <div class="skill"> <i class="devicon-vscode-plain colored"></i> <span> VS Code </span> </div>
+                    <div class="skill"> <i class="devicon-visualstudio-plain colored"></i> <span> Visual Studio </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-microchip"></i> <span> TinkerCad </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-server"></i> <span> XAMPP </span> </div>
+                    <div class="skill"> <i class="fa-brands fa-github"></i> <span> Github </span> </div>
+
+                    <div class="skill"> <i class="fa-solid fa-code"></i> <span> Dev-C++ </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-laptop-code"></i> <span> Netbeans </span> </div>
+                    <div class="skill"> <i class="devicon-vscode-plain colored"></i> <span> VS Code </span> </div>
+                    <div class="skill"> <i class="devicon-visualstudio-plain colored"></i> <span> Visual Studio </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-microchip"></i> <span> TinkerCad </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-server"></i> <span> XAMPP </span> </div>
+                    <div class="skill"> <i class="fa-brands fa-github"></i> <span> Github </span> </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+
+        const memoryScenes = document.querySelectorAll('.memories');
+
+        const memoryObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-active');
+                } else {
+                    entry.target.classList.remove('is-active');
+                }
+            });
+        }, {
+            threshold: 0.5
+        });
+
+        memoryScenes.forEach((scene) => {
+            memoryObserver.observe(scene);
+        });
+
+    </script>
+
+</body>
+</html>
