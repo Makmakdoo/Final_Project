@@ -1,0 +1,11 @@
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\bin\Debug\Desoloc-Lab3.exe.config
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\bin\Debug\Desoloc-Lab3.exe
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\bin\Debug\Desoloc-Lab3.pdb
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc-Lab3.csproj.AssemblyReference.cache
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc_Lab3.Form1.resources
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc_Lab3.Properties.Resources.resources
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc-Lab3.csproj.GenerateResource.cache
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc-Lab3.csproj.CoreCompileInputs.cache
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc-Lab3.exe
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc-Lab3.pdb
+C:\Users\NEW USER\source\repos\Desoloc-Lab3\Desoloc-Lab3\obj\Debug\Desoloc_Lab3.Form2.resources

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You!</title>
+
+    <style>
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .bgvid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .thankyou {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            text-align: center;
+
+            position: relative;
+            z-index: 1;
+        }
+
+        .thankyou h1 {
+            font-family: 'Happy';
+            color: bisque;
+            font-size: 150px;
+            text-shadow: 1px 1px 10px rgb(120, 118, 118);
+            margin: 0;
+        }
+
+        .thankyou p {
+            font-family: 'Happy';
+            color: bisque;
+            font-size: 50px;
+            text-shadow: 1px 1px 10px rgb(120, 118, 118);
+            margin: 15px 0 30px;
+        }
+
+        .thankyou a {
+            font-family: 'Pixels';
+            font-size: 20px;
+            text-decoration: none;
+            color: bisque;
+            background: rgba(125, 107, 110, 0.7);
+            padding: 12px 25px;
+            border-radius: 30px;
+            transition: 0.3s ease;
+        }
+
+        .thankyou a:hover {
+            background: rgb(98, 208, 222);
+            transform: translateY(-3px);
+        }
+
+        .thankyou-buttons {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .thankyou-buttons a {
+            font-family: 'Pixels';
+            font-size: 20px;
+            text-decoration: none;
+            color: bisque;
+            background: rgba(125, 107, 110, 0.7);
+            padding: 12px 25px;
+            border-radius: 30px;
+            transition: 0.3s ease;
+        }
+
+        .thankyou-buttons a:hover {
+            background: rgb(98, 208, 222);
+            transform: translateY(-3px);
+        }
+
+        /*Fonts*/
+
+        @font-face {
+            font-family: "Happy";
+            src: url(Fonts/Happy\ Serif.ttf);
+        }
+
+        @font-face {
+            font-family: "Pixels";
+            src: url(Fonts/KiwiSoda.ttf);
+        }
+
+        @media (max-width: 600px) {
+
+    .thankyou {
+        padding: 20px;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    .thankyou h1 {
+        font-size: 65px;
+    }
+
+    .thankyou p {
+        font-size: 25px;
+        margin: 10px 0 25px;
+    }
+
+    .thankyou-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .thankyou-buttons a {
+        font-size: 16px;
+        padding: 12px 25px;
+        text-align: center;
+        width: 180px;
+        box-sizing: border-box;
+    }
+
+    .bgvid {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <section class="thankyou">
+        <video class="bgvid" autoplay muted loop playsinline preload="auto" poster="Photos/bgpic.png">
+        <source src="Videos/waking up.mp4" type="video/mp4">
+    </video>
+        <h1>Thank You!</h1>
+        <p>Your message has been received.</p>
+        <div class="thankyou-buttons">
+            <a href="portfolio.html">Wake up!?</a>
+            <a href="about.html#contact">Keep Dreaming!!</a>
+        </div>
+    </section>
+
+</body>
+</html>

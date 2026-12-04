@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelpicsdatkom</title>
+    <style>
+       
+        html{
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+            flex-wrap: wrap;
+        }
+
+       body{
+            font-family:'Courier New', Courier, monospace;
+            margin: 5px;
+            background-color: powderblue;
+            font-size: larger;
+        }
+
+        header{
+            text-align: center;
+            padding: 15px;
+            background: rgb(137, 219, 228);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0px;
+            backdrop-filter: blur(45px);
+        }
+
+        .header{
+            color: white;
+           -webkit-text-stroke: 1px black;
+           text-shadow: 0 0 10px rgb(9, 47, 58);
+           font-size: 35px;
+           font-weight: 600;
+           font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode';
+        }
+
+        nav a{
+            color: white;
+            background: rgb(98, 208, 222);
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 50px;
+            border: 3px solid rgb(85, 177, 190);
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background: rgb(145, 224, 235);
+            color: black;
+        }
+
+         #home, #about, #gallery{
+             min-height: 50vh;
+            width: 100;
+            margin:20px;
+        }
+
+        #contact{
+            margin:20px;
+            font-size: 20px;
+        }
+
+         #home p, #about p {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 20px;
+            padding: 10px;
+        }
+
+        h2{
+            font-size: 35px;
+            color: white;
+            -webkit-text-stroke: 1px black;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-shadow: 0 0 10px rgb(9, 47, 58);
+            background: rgb(98, 208, 222);
+             border-radius: 50px;
+            border: 3px solid rgb(85, 177, 190);
+            text-align: center;
+        }
+
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            padding: 10px;
+            margin: 20px;
+        }
+
+        .container img{
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50px;
+        }
+
+        img:nth-child(4n+1){
+            grid-column: 1/4;
+        }
+
+        img:hover{
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+        @media screen and (max-width:600px){
+            nav{
+                flex-direction: column;
+            }
+
+            
+            nav a{
+                padding: 8px 10px;
+                font-size: 14px;
+            }
+
+            .container{
+                grid-template-columns: 1fr;
+            }
+
+            .header{
+                font-size: 22px;
+
+            }
+        }
+
+        footer{
+           background: rgb(98, 208, 222);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            -webkit-text-stroke: 1px black;
+             font-weight: bold;
+              font-size: 30px;
+               font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-shadow: 0 0 10px rgb(9, 47, 58);
+        }
+
+    </style>
+</head>
+
+<body>
+    
+    <header>
+         <div class="header">TrvlPcs</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    </header>
+
+    <section id="home">
+        <h2 style="text-align: center;">Home</h2>
+        <p>
+            Lorem ipsum dolor sit amet. Ut quaerat vero et voluptatem voluptas aut quis voluptates. Aut ullam iusto non molestiae similique eum animi autem et itaque fugiat ut alias officiis qui nisi cupiditate aut eveniet rerum. Ut dolor unde ab mollitia placeat ex ipsa explicabo sit adipisci neque aut omnis dolorem qui sequi quod. Ut consectetur perferendis aut corrupti dolorum sit explicabo quia sit enim omnis est voluptatibus rerum. 
+          <br> <br>  Et assumenda aspernatur hic quis facere eum soluta voluptates et voluptates perspiciatis ut dicta corporis est autem esse sed corporis omnis! Ut perspiciatis maiores qui facilis voluptate qui consequatur exercitationem qui quibusdam nesciunt et maxime velit. Ea quis rerum nam sapiente eligendi nam possimus repellendus qui nemo deserunt aut corrupti vero ut optio recusandae.
+          <br> <br> Est velit vitae et excepturi Quis sed distinctio saepe sit consequatur modi ab voluptas eligendi non voluptate laboriosam. Quo rerum blanditiis in blanditiis expedita ea asperiores autem qui delectus sequi. Est fuga voluptas quo dolorem iusto non ducimus iusto ut inventore galisum et tempore possimus sed quia ratione. 
+            </p>
+
+    </section>
+
+    <section id="about">
+        <h2 style="text-align: center;">About</h2>
+        <p>
+            Lorem ipsum dolor sit amet. Ut quaerat vero et voluptatem voluptas aut quis voluptates. Aut ullam iusto non molestiae similique eum animi autem et itaque fugiat ut alias officiis qui nisi cupiditate aut eveniet rerum. Ut dolor unde ab mollitia placeat ex ipsa explicabo sit adipisci neque aut omnis dolorem qui sequi quod. Ut consectetur perferendis aut corrupti dolorum sit explicabo quia sit enim omnis est voluptatibus rerum. 
+           <br> <br>Et assumenda aspernatur hic quis facere eum soluta voluptates et voluptates perspiciatis ut dicta corporis est autem esse sed corporis omnis! Ut perspiciatis maiores qui facilis voluptate qui consequatur exercitationem qui quibusdam nesciunt et maxime velit. Ea quis rerum nam sapiente eligendi nam possimus repellendus qui nemo deserunt aut corrupti vero ut optio recusandae.
+           <br> <br>Est velit vitae et excepturi Quis sed distinctio saepe sit consequatur modi ab voluptas eligendi non voluptate laboriosam. Quo rerum blanditiis in blanditiis expedita ea asperiores autem qui delectus sequi. Est fuga voluptas quo dolorem iusto non ducimus iusto ut inventore galisum et tempore possimus sed quia ratione. 
+            </p>
+    </section>
+
+    <section id="gallery">
+        <h2 style="text-align: center;">Gallery</h2>
+
+        <div class="container">
+            <img src="https://picsum.photos/400/300?1">
+            <img src="https://picsum.photos/400/300?2">
+            <img src="https://picsum.photos/400/300?3">
+            <img src="https://picsum.photos/400/300?4">
+            <img src="https://picsum.photos/400/300?5">
+            <img src="https://picsum.photos/400/300?6/">
+            <img src="https://picsum.photos/400/300?7">
+            <img src="https://picsum.photos/400/300?8">
+            <img src="https://picsum.photos/400/300?9">
+            <img src="https://picsum.photos/400/300?10">
+            <img src="https://picsum.photos/400/300?11">
+            <img src="https://picsum.photos/400/300?12">
+            <img src="https://picsum.photos/400/300?13">
+        </div>
+
+    </section>
+
+    <section id="contact">
+        <h2 style="text-align: center;">Contacts</h2>
+        <p style="text-align: justify;">
+           <b>Email:</b>sample@email.com <br>
+            <b>Address:</b> 123 Sample Street, Sample City <br>
+             <b>Phone:</b> 09123456789 <br>
+             <b>Telephone:</b> (01) 123-4567 <br>
+        </p>
+    </section>
+
+    <footer>
+        Demo Website
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\bin\Debug\DESOLOC-LAB1.exe.config
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\bin\Debug\DESOLOC-LAB1.exe
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\bin\Debug\DESOLOC-LAB1.pdb
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC-LAB1.csproj.AssemblyReference.cache
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC_LAB1.Form1.resources
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC_LAB1.Form2.resources
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC_LAB1.Properties.Resources.resources
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC-LAB1.csproj.GenerateResource.cache
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC-LAB1.csproj.CoreCompileInputs.cache
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC-LAB1.exe
+C:\Users\NEW USER\source\repos\DESOLOC-LAB1\DESOLOC-LAB1\obj\Debug\DESOLOC-LAB1.pdb

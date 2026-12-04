@@ -339,9 +339,10 @@
             animation-direction: reverse;
         }
 
-        .cont:hover .conttrack{
+        .cont:hover .conttrack, .contreverse:hover .conttrack {
             animation-play-state: paused;
         }
+
 
         .skill{
             display: inline-flex;
@@ -364,6 +365,173 @@
 
         .skill i {
             font-size: 20px;
+        }
+
+        .projheading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .projheading h1 {
+            font-family: 'Grape', serif;
+            font-size: 65px;
+            color: rgb(255, 255, 255);
+            margin: 0;
+        }
+
+        .projheading p {
+            color: rgb(255, 255, 255);
+            font-family: 'Pixels', serif;
+            font-size: 18px;
+        }
+
+        .projcont {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1300px;
+            margin: auto;
+            max-width: 1300px;
+        }
+
+        .projcard{
+            background: rgba(194, 178, 201, 0.9);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgb(255, 228, 221);
+        }
+
+        .projcard img{
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .projinfo{
+            padding: 20px;
+            color: rgb(125, 107, 110);
+        }
+
+        .projinfo h2{
+            font-family: 'Grape', serif;
+            font-size: 30px;
+            margin: 0 0 10px;
+        }
+
+        .projinfo p {
+            font-family: 'Grape', serif;
+            font-size: 30px;
+            margin: 0 0 10px;
+        }
+
+        .projlang{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 20px 0;
+        }
+
+        .projlang span{
+            background: rgba(255, 255, 255, 0.6);
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .projlink{
+            display: flex;
+            gap: 10px;
+        }
+
+        .projlink a{
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            background: rgb(125, 107, 110);
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+
+        .contactme{
+            min-height: 100vh;
+            padding: 80px 10%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-image: url("Photos/1.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .contactme h1{
+            font-family: 'Grape', serif;
+            font-size: 100px;
+            color: rgb(125, 107, 110);
+            text-shadow: 0 0 15px white;
+            margin-bottom: 35px;
+        }
+
+        .form{
+            width: 100%;
+            max-width: 950px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .left{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .left input, .right textarea{
+            width: 100%;
+            box-sizing: border-box;
+            padding: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 12px;
+            background: rgba(194, 178, 201, 0.75);
+            color: rgb(125, 107, 110);
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .left input{
+            height: 60px;
+        }
+
+        .right textarea{
+            height: 220px;
+            resize: none;
+        }
+
+        .form input::placeholder, .form textarea::placeholder{
+            color: rgb(125, 107, 110);
+        }
+
+        .form button{
+            grid-column: 1 / 3;
+            justify-self: center;
+            padding: 14px 45px;
+            border: none;
+            border-radius: 30px;
+            background: rgb(125, 107, 110);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .form button:hover{
+            background: rgb(98, 208, 222);
+            transform: translateY(-3px);
         }
 
         /*Animations*/
@@ -420,6 +588,253 @@
             src: url(Fonts/KiwiSoda.ttf);
         }
 
+        @font-face {
+            font-family: "Red";
+            src: url(Fonts/Redden.ttf);
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 600px) {
+
+            /* NAVIGATION */
+            header {
+                left: 50%;
+                bottom: 10px;
+                width: 95%;
+            }
+
+            nav {
+                width: 100%;
+                gap: 5px;
+                justify-content: space-evenly;
+            }
+
+            nav a {
+                font-size: 13px;
+                padding: 8px 4px;
+            }
+
+            /* ABOUT */
+            .about-container {
+                flex-direction: column;
+                justify-content: center;
+                gap: 25px;
+                padding: 50px 20px 100px;
+                text-align: center;
+            }
+
+            .about-text {
+                width: 100%;
+            }
+
+            .about-text h1 {
+                font-size: 30px !important;
+                transform: none;
+            }
+
+            .about-text h2 {
+                font-size: 38px !important;
+                margin: 10px 0;
+            }
+
+            .about-text p {
+                font-size: 16px;
+                line-height: 1.6;
+                margin: 15px 0;
+                transform: none;
+            }
+
+            .about-photo {
+                width: 220px;
+                padding: 10px 10px 15px;
+            }
+
+            .about-photo img {
+                height: 260px;
+            }
+
+            .socials {
+                gap: 18px;
+            }
+
+            .socials a {
+                font-size: 20px;
+            }
+
+            /* EDUCATION */
+            .educpage {
+                background-attachment: scroll;
+            }
+
+            .deep {
+                padding: 50px 15px 0;
+                box-sizing: border-box;
+            }
+
+            .deep h1 {
+                font-size: 45px;
+            }
+
+            .memories {
+                padding: 30px 15px;
+                min-height: 100vh;
+            }
+
+            .heading span {
+                font-size: 25px;
+            }
+
+            .heading h1 {
+                font-size: 55px;
+            }
+
+            .heading p {
+                font-size: 27px;
+            }
+
+            .photo {
+                width: 110px;
+                height: 140px;
+                padding: 6px 6px 20px;
+            }
+
+            .photo1 {
+                top: 12%;
+                left: 3%;
+            }
+
+            .photo2 {
+                bottom: 10%;
+                right: 3%;
+            }
+
+            /* SKILLS */
+            .skills {
+                background-attachment: scroll;
+                padding: 50px 0;
+            }
+
+            .skillheading h1 {
+                font-size: 65px;
+            }
+
+            .skill {
+                padding: 10px 15px;
+                font-size: 15px;
+            }
+
+            .skill i {
+                font-size: 17px;
+            }
+
+            /* PROJECTS */
+            .projheading {
+                padding: 0 15px;
+                margin: 40px 0 25px;
+            }
+
+            .projheading h1 {
+                font-size: 48px;
+            }
+
+            .projheading p {
+                font-size: 15px;
+            }
+
+            .projcont {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                width: 88%;
+                margin: auto;
+            }
+
+            .projcard img {
+                height: 190px;
+            }
+
+            .projinfo {
+                padding: 18px;
+            }
+
+            .projinfo h2 {
+                font-size: 27px;
+            }
+
+            .projinfo p {
+                font-size: 21px;
+                line-height: 1.4;
+            }
+
+            /* CONTACT */
+            .contactme {
+                padding: 60px 20px;
+                background-attachment: scroll;
+            }
+
+            .contactme h1 {
+                font-size: 65px;
+                text-align: center;
+                margin-bottom: 25px;
+            }
+
+            .form {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .left {
+                gap: 15px;
+            }
+
+            .left input {
+                height: 55px;
+            }
+
+            .right textarea {
+                height: 180px;
+            }
+
+            .form button {
+                grid-column: 1;
+                width: fit-content;
+                justify-self: center;
+            }
+        }
+
+        /* SMALLER PHONES */
+        @media (max-width: 400px) {
+
+            nav a {
+                font-size: 11px;
+                padding: 7px 2px;
+            }
+
+            .about-text h2 {
+                font-size: 32px !important;
+            }
+
+            .deep h1 {
+                font-size: 38px;
+            }
+
+            .heading h1 {
+                font-size: 45px;
+            }
+
+            .skillheading h1 {
+                font-size: 55px;
+            }
+
+            .projheading h1 {
+                font-size: 42px;
+            }
+
+            .contactme h1 {
+                font-size: 55px;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -435,6 +850,7 @@
             <a href= "#projects">PROJECTS</a>
 
             <a href= "#contact">CONTACT</a>
+
         </nav>
     </header>
 
@@ -446,13 +862,13 @@
                     <h1 style="font-family:'Pixels'; font-size: 45px;">Hello, I'm</h1>
                     <h2 style="font-size: 70px;">Mackenzie Desoloc</h2>
                     <p>
-                        Lorem ipsum dolor sit amet. Ut quaerat vero et voluptatem voluptas aut quis voluptates. Aut ullam iusto non molestiae similique eum animi autem et itaque fugiat ut alias officiis qui nisi cupiditate aut eveniet rerum. Ut dolor unde ab mollitia placeat ex ipsa explicabo sit adipisci neque aut omnis dolorem qui sequi quod. Ut consectetur perferendis aut corrupti dolorum sit explicabo quia sit enim omnis est voluptatibus rerum. 
+                        ⚝ A college student of Information Technology focused on improving my skills on designing and on becoming a Web Developer. Over my time at CVSU I've built projects ranging from creating GUI applications and Web designing. I'm willing to learn and explore for my improvement. Take a look through my work below, and reach out if you'd like. ⚝ 
                     </p>
                 </div>
 
 
                     <div class="about-photo">
-                        <img src="Photos/profile.png">
+                        <img src="Photos/profile.jpg">
 
                         <div class="socials">
                             <a href="https://www.instagram.com/makinsiiii?knvt=MW8wOTJxcjJ0d3B5bA=="><i class="fa-brands fa-instagram"></i></a>
@@ -483,8 +899,8 @@
                 <p> Sta. Cruz Elementary <br> School</p>
             </div>
 
-            <img class="photo photo1" src="Photos/profile.png" alt="Elementary Days">
-            <img class="photo photo2" src="Photos/profile.png" alt="Elementary Days">
+            <img class="photo photo1" src="Photos/elem1.jpg" alt="Elementary Days">
+            <img class="photo photo2" src="Photos/elem2.jpg" alt="Elementary Days">
 
         </div>
 
@@ -496,8 +912,8 @@
                 <p> Dasmarinas West National <br> High School </p>
             </div>
 
-            <img class="photo photo1" src="Photos/profile.png" alt="Highschook Days">
-            <img class="photo photo2" src="Photos/profile.png" alt="Highschool Days">
+            <img class="photo photo1" src="Photos/hs1.jpg" alt="Highschook Days">
+            <img class="photo photo2" src="Photos/hs2.jpg" alt="Highschool Days">
 
         </div>
 
@@ -509,8 +925,8 @@
                 <p> Emilio Aguinaldo College <br> Cavite </p>
             </div>
 
-            <img class="photo photo1" src="Photos/profile.png" alt="SHS Days">
-            <img class="photo photo2" src="Photos/profile.png" alt="SHS Days">
+            <img class="photo photo1" src="Photos/shs1.jpg" alt="SHS Days">
+            <img class="photo photo2" src="Photos/shs2.jpg" alt="SHS Days">
 
         </div>
 
@@ -600,8 +1016,152 @@
                 </div>
             </div>
         </div>
+
+            <div class="projheading">
+                <h1>Little Creations</h1>
+                <p>A collection of projects I've worked on</p>
+            </div>
+
+            <div class="projcont">
+                <div class="projcard">
+                    <img src="Photos/BINGO C++.png" alt="Project 1">
+
+                    <div class="projinfo">
+                        <h2> BINGO </h2>
+                        <p>A player vs bot American BINGO game with automatic marking and no gui. It also shows different patterns for winning.</p>
+
+                        <div class="projlang">
+                            <span>C++</span>
+                            <span>DevC++</span>
+                        </div>
+                        <div class="projlink">
+                            <a href="Projects/BINGO C++.cpp" target="_blank">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projcard">
+                    <img src="Photos/BINGO Java.png" alt="Project 2">
+
+                    <div class="projinfo">
+                        <h2> BINGO (GUI) </h2>
+                        <p>Another American BINGO Game with player vs bot setting but this time the player should be the one to mark its own card. To win the player must achieve the given pattern. Only 1 card is available and only have 1 round</p>
+
+                        <div class="projlang">
+                            <span>Java</span>
+                            <span>NetBeans</span>
+                        </div>
+                        <div class="projlink">
+                            <a href="Projects/BINGO Java.java" target="_blank">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projcard">
+                    <img src="Photos/html.png" alt="Project 3">
+
+                    <div class="projinfo">
+                        <h2> TrvlPcs </h2>
+                        <p>An activity during our DCIT 21</p>
+
+                        <div class="projlang">
+                            <span>Html</span>
+                            <span>CSS</span>
+                            <span>Visual Studio Code</span>
+                        </div>
+                        <div class="projlink">
+                            <a href="Projects/TrvlPcs.html" target="_blank">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projcard">
+                    <img src="Photos/slamnote.png" alt="Project 4">
+
+                    <div class="projinfo">
+                        <h2> SlamNote </h2>
+                        <p>An activity during our DCIT 50, about filling up details to create a slamnote. </p>
+
+                        <div class="projlang">
+                            <span>C#</span>
+                            <span>Visual Studio</span>
+                        </div>
+                        <div class="projlink">
+                            <a href="Projects/SlamNote/DESOLOC-LAB1" target="_blank">View Code</a>   
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projcard">
+                    <img src="Photos/regis.png" alt="Project 5">
+
+                    <div class="projinfo">
+                        <h2> Registration Form </h2>
+                        <p>An activity during our DCIT 50.</p>
+
+                        <div class="projlang">
+                            <span>C#</span>
+                            <span>Visual Studio</span>
+                        </div>
+                        <div class="projlink">
+                            <a href="Projects/Registration/DESOLOC-LABACT2/" target="_blank">View Code</a>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="projcard">
+                    <img src="Photos/Grade.png" alt="Project 6">
+
+                    <div class="projinfo">
+                        <h2> Grade Evaluator </h2>
+                        <p>An activity during our DCIT 50. It has user/student's name and grade input to calculate the average and corresponding remarks.</p>
+
+                        <div class="projlang">
+                            <span>C#</span>
+                            <span>Visual Studio</span>
+                        </div>
+                        <div class="projlink">
+                            <a href="Projects/Grade Evaluator/Desoloc-Lab3/" target="_blank">View Code</a>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="projcard">
+                    <img src="Photos/BINGO.png" alt="Project ">
+
+                    <div class="projinfo">
+                        <h2> ROYAL BINGO CLUB (In Progress) </h2>
+                        <p> A project for DCIT 50. A British BINGO game with player vs bot setting and have an audio and manual marking, the player could choose up to 4 cards as well as the bot. </p>
+
+                        <div class="projlang">
+                            <span>C#</span>
+                            <span>Visual Studio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
     </section>
 
+    <section class="contactme" id="contact">
+        <h1>Contact me (Optional)</h1>
+
+        <form class="form" action="thanks.html" method="get">
+
+            <div class="left">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email">
+                <input type="text" placeholder="Subject">
+            </div>
+
+            <div class="right">
+                <textarea placeholder="Message"></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
 
     <script>
 

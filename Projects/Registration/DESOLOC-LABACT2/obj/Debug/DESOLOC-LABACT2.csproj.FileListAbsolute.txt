@@ -1,0 +1,12 @@
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\bin\Debug\DESOLOC-LABACT2.exe.config
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\bin\Debug\DESOLOC-LABACT2.exe
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\bin\Debug\DESOLOC-LABACT2.pdb
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC-LABACT2.csproj.AssemblyReference.cache
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC_LABACT2.Form1.resources
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC_LABACT2.Form2.resources
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC_LABACT2.Form3.resources
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC_LABACT2.Properties.Resources.resources
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC-LABACT2.csproj.GenerateResource.cache
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC-LABACT2.csproj.CoreCompileInputs.cache
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC-LABACT2.exe
+C:\Users\NEW USER\source\repos\DESOLOC-LABACT2\DESOLOC-LABACT2\obj\Debug\DESOLOC-LABACT2.pdb

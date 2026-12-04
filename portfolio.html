@@ -215,7 +215,126 @@
             }
         }
 
-        
+                /* MOBILE RESPONSIVE */
+        @media (max-width: 600px) {
+
+            html, body {
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+            }
+
+            body {
+                background-attachment: scroll;
+                background-position: center;
+            }
+
+            .bgvid {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            /* Welcome Message */
+            .wcmsg {
+                width: 100%;
+                height: 100vh;
+                height: 100dvh;
+                justify-content: center;
+                align-items: center;
+                padding: 0 15px;
+                box-sizing: border-box;
+                font-size: 35px;
+            }
+
+            .anmtn {
+                width: 100%;
+                max-width: 500px;
+                height: auto;
+                overflow: visible;
+            }
+
+            .anmtn text {
+                font-size: 45px;
+            }
+
+            /* Cloud Button */
+            .arrow {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .cloud-button img {
+                width: 80px;
+            }
+
+            /* Popup */
+            .dreampop {
+                width: 160px;
+                padding: 12px;
+                right: 0;
+                bottom: 85px;
+                box-sizing: border-box;
+            }
+
+            .enter {
+                font-size: 14px;
+            }
+
+            .dreampop a,
+            .dreampop button {
+                width: 48px;
+                font-size: 13px;
+            }
+
+            /* Dreaming Screen */
+            .loadingscreen {
+                width: 100%;
+                height: 100%;
+                height: 100dvh;
+            }
+
+            .loading-bg {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .loadingscreen span {
+                font-size: 30px;
+                letter-spacing: 5px;
+            }
+        }
+
+        /* SMALLER PHONES */
+        @media (max-width: 400px) {
+
+            .wcmsg {
+                padding: 0 10px;
+            }
+
+            .anmtn text {
+                font-size: 38px;
+            }
+
+            .arrow {
+                bottom: 15px;
+                right: 15px;
+            }
+
+            .cloud-button img {
+                width: 70px;
+            }
+
+            .loading {
+                white-space: nowrap;
+            }
+
+            .loadingscreen span {
+                font-size: 23px;
+                letter-spacing: 3px;
+            }
+        }
 
     </style>
 </head>
