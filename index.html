@@ -15,7 +15,6 @@
         }
 
         body{
-            margin: 0;
             background-image: url("Photos/homepage-poster.jpg");
             background-size: cover;
             background-position: center;
@@ -215,14 +214,8 @@
             }
         }
 
-                /* MOBILE RESPONSIVE */
+        /* MOBILE RESPONSIVE */
         @media (max-width: 600px) {
-
-            html, body {
-                width: 100%;
-                height: 100%;
-                overflow: hidden;
-            }
 
             body {
                 background-attachment: scroll;
@@ -244,18 +237,26 @@
                 align-items: center;
                 padding: 0 15px;
                 box-sizing: border-box;
-                font-size: 35px;
+                font-size: 65px;
             }
 
             .anmtn {
                 width: 100%;
-                max-width: 500px;
+                max-width: 600px;
                 height: auto;
                 overflow: visible;
             }
 
             .anmtn text {
-                font-size: 45px;
+                font-size: 80px;
+            }
+
+            .anmtn .first {
+                transform: translateY(0);
+            }
+
+            .anmtn .second {
+                transform: translateY(55px);
             }
 
             /* Cloud Button */
@@ -306,36 +307,6 @@
             }
         }
 
-        /* SMALLER PHONES */
-        @media (max-width: 400px) {
-
-            .wcmsg {
-                padding: 0 10px;
-            }
-
-            .anmtn text {
-                font-size: 38px;
-            }
-
-            .arrow {
-                bottom: 15px;
-                right: 15px;
-            }
-
-            .cloud-button img {
-                width: 70px;
-            }
-
-            .loading {
-                white-space: nowrap;
-            }
-
-            .loadingscreen span {
-                font-size: 23px;
-                letter-spacing: 3px;
-            }
-        }
-
     </style>
 </head>
 <body>
@@ -353,7 +324,7 @@
             </text>
 
             <text x="50%" y="110" text-anchor="middle" class="second">
-                Dream Land!
+                My Dream!
             </text>
 
         </svg>
@@ -408,7 +379,7 @@
             document.getElementById("loading").style.display = "flex";
 
             setTimeout(function() {
-                window.location.href = "about.html";
+                window.location.href = "portfolio.html";
             }, 6000);
         }
         window.addEventListener("pageshow", function() {

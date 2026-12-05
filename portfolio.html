@@ -130,24 +130,6 @@
             background-repeat: no-repeat;
         }
 
-        .about-container{
-            position: relative;
-            z-index: 1;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: space-evenly;
-            padding: 40px;
-            gap: 50px;
-        }
-
-        section {
-            min-height: 100vh;
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-        }
-
         /* About Me BG*/
         .about-section {
             background-image: url("Photos/4.jpg");
@@ -262,34 +244,70 @@
             font-size: 50px;
         }
 
-        .photo{
+        .photo {
             position: absolute;
             width: 230px;
             height: 280px;
-            object-fit: cover;
             padding: 10px 10px 35px;
             background: rgb(255, 255, 255);
             box-shadow: 0 8px 25px rgb(133, 1, 1);
             transition: transform .5s ease;
             animation: float 5s ease-in-out infinite;
+            box-sizing: border-box;
+            overflow: hidden;
         }
 
-        .photo1{
-             top: 18%;
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: 0.4s ease;
+        }
+
+        .photo:hover {
+            transform: rotate(0deg) scale(1.08);
+            z-index: 5;
+        }
+
+        .photo-desc {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 35px;
+            background: rgba(90, 134, 173, 0.297);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            box-sizing: border-box;
+            opacity: 0;
+            transition: 0.4s ease;
+        }
+
+        .photo-desc p {
+            color: white;
+            font-family: 'Pixels', serif;
+            font-size: 13px;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        .photo:hover .photo-desc {
+            opacity: 1;
+        }
+
+        .photo1 {
+            top: 15%;
             left: 10%;
             transform: rotate(-8deg);
         }
 
-        .photo2{
-            bottom: 15%;
+        .photo2 {
+            bottom: 12%;
             right: 10%;
             transform: rotate(8deg);
-            animation-delay: 1.5s;
-        }
-
-        .photo:hover{
-            transform: rotate(0deg) scale(1.08);
-            z-index: 5;
         }
 
         /*Language&Tools*/
@@ -348,7 +366,7 @@
             display: inline-flex;
             flex: 0 0 auto;
             align-items: center;
-            justify-content: flex;
+            justify-content: center;
             gap: 12px;
             width:fit-content;
             padding: 12px 20px;
@@ -391,7 +409,6 @@
             gap: 30px;
             max-width: 1300px;
             margin: auto;
-            max-width: 1300px;
         }
 
         .projcard{
@@ -602,17 +619,22 @@
                 left: 50%;
                 bottom: 10px;
                 width: 95%;
+                transform: translateX(-50%) ;
             }
 
             nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px 15px;
                 width: 100%;
-                gap: 5px;
-                justify-content: space-evenly;
             }
 
             nav a {
-                font-size: 13px;
-                padding: 8px 4px;
+                font-size: 20px;
+                padding: 8px 10px;
+                white-space: nowrap;
             }
 
             /* ABOUT */
@@ -648,6 +670,7 @@
             .about-photo {
                 width: 220px;
                 padding: 10px 10px 15px;
+                order: -1;
             }
 
             .about-photo img {
@@ -700,13 +723,33 @@
             }
 
             .photo1 {
-                top: 12%;
+                top: 10%;
                 left: 3%;
             }
 
             .photo2 {
-                bottom: 10%;
+                bottom: 8%;
                 right: 3%;
+            }
+
+            .photo-desc {
+                position: absolute;
+                top: 6px;
+                left: 6px;
+                right: 6px;
+                bottom: 20px;
+                background: rgba(90, 134, 173, 0.297);
+                box-sizing: border-box;
+                padding: 5px;
+            }
+
+            .photo-desc p {
+                font-size: 10px;
+                line-height: 1.4;
+            }
+
+            .photo.show-desc .photo-desc {
+                opacity: 1;
             }
 
             /* SKILLS */
@@ -802,46 +845,13 @@
             }
         }
 
-        /* SMALLER PHONES */
-        @media (max-width: 400px) {
-
-            nav a {
-                font-size: 11px;
-                padding: 7px 2px;
-            }
-
-            .about-text h2 {
-                font-size: 32px !important;
-            }
-
-            .deep h1 {
-                font-size: 38px;
-            }
-
-            .heading h1 {
-                font-size: 45px;
-            }
-
-            .skillheading h1 {
-                font-size: 55px;
-            }
-
-            .projheading h1 {
-                font-size: 42px;
-            }
-
-            .contactme h1 {
-                font-size: 55px;
-            }
-        }
-
     </style>
 </head>
 <body>
     <header>
         <nav> 
 
-            <a href= "portfolio.html">HOME</a>
+            <a href= "index.html">HOME</a>
 
             <a href= "#about">ABOUT</a>
 
@@ -899,8 +909,19 @@
                 <p> Sta. Cruz Elementary <br> School</p>
             </div>
 
-            <img class="photo photo1" src="Photos/elem1.jpg" alt="Elementary Days">
-            <img class="photo photo2" src="Photos/elem2.jpg" alt="Elementary Days">
+                <div class="photo photo1">
+                    <img src="Photos/elem1.jpg" alt="Elementary Days">
+                    <div class="photo-desc">
+                        <p>✧The day of our Graduation✧</p>
+                    </div>
+                </div>
+
+                <div class="photo photo2">
+                    <img src="Photos/elem2.jpg" alt="Elementary Days">
+                    <div class="photo-desc">
+                        <p>✧Became a star scout leader!✧</p>
+                    </div>
+                </div>
 
         </div>
 
@@ -912,8 +933,19 @@
                 <p> Dasmarinas West National <br> High School </p>
             </div>
 
-            <img class="photo photo1" src="Photos/hs1.jpg" alt="Highschook Days">
-            <img class="photo photo2" src="Photos/hs2.jpg" alt="Highschool Days">
+            <div class="photo photo1">
+                <img src="Photos/hs1.jpg" alt="Highschool Days">
+                <div class="photo-desc">
+                    <p>✰Our Moving up Ceremony!✰ </p>
+                </div>
+            </div>
+
+            <div class="photo photo2">
+                <img  src="Photos/hs2.jpg" alt="Highschool Days">
+                <div class="photo-desc">
+                    <p>✰Got an award :0✰</p>
+                </div>
+            </div>
 
         </div>
 
@@ -925,8 +957,19 @@
                 <p> Emilio Aguinaldo College <br> Cavite </p>
             </div>
 
-            <img class="photo photo1" src="Photos/shs1.jpg" alt="SHS Days">
-            <img class="photo photo2" src="Photos/shs2.jpg" alt="SHS Days">
+                <div class="photo photo1">
+                    <img src="Photos/shs1.jpg" alt="SHS Days">
+                    <div class="photo-desc">
+                        <p>✵Joined Cricket for Intrams✵</p>
+                    </div>
+                </div>
+            
+                <div class="photo photo2">
+                    <img src="Photos/shs2.jpg" alt="SHS Days">
+                    <div class="photo-desc">
+                        <p>✵Graduation Day!!✵</p>
+                    </div>
+                </div>
 
         </div>
 
@@ -938,8 +981,19 @@
                 <p> Cavite State University <br> Silang Campus</p>
             </div>
 
-            <img class="photo photo1" src="Photos/profile.png" alt="Elementary Days">
-            <img class="photo photo2" src="Photos/profile.png" alt="Elementary Days">
+            <div class="photo photo1">
+                <img src="Photos/clg1.jpg" alt="College Days">
+                    <div class="photo-desc">
+                        <p>☆Our performance on PATHFITT Hiphop☆</p>
+                    </div>
+            </div>
+            
+            <div class="photo photo2">
+                <img src="Photos/clg2.jpg" alt="College Days">
+                    <div class="photo-desc">
+                        <p>☆First time going to CVSU Main☆</p>
+                    </div>
+            </div>
 
         </div>
 
@@ -962,11 +1016,11 @@
                     <div class="skill"> <i class="devicon-java-plain colored"></i> <span> Java </span> </div>
                     <div class="skill"> <i class="devicon-html5-plain colored"></i> <span> HTML </span> </div>
                     <div class="skill"> <i class="devicon-css3-plain colored"></i> <span> CSS </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> English </span> </div>
                     <div class="skill"> <i class="devicon-javascript-plain colored"></i> <span> JavaScript </span></div>
                     <div class="skill"> <i class="devicon-mysql-plain colored"></i> <span> MySQL </span> </div>
                     <div class="skill"> <i class="devicon-microsoftsqlserver-plain colored"></i> <span> SQL </span> </div>
                     <div class="skill"> <i class="devicon-mariadb-plain colored"></i> <span> MariaDB </span> </div>
-                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> English </span> </div>
                     <div class="skill"> <i class="fa-solid fa-language"></i> <span> Tagalog </span> </div>
 
                     <div class="skill"> <i class="devicon-csharp-plain colored"></i> <span> C# </span> </div>
@@ -974,11 +1028,11 @@
                     <div class="skill"> <i class="devicon-java-plain colored"></i> <span> Java </span> </div>
                     <div class="skill"> <i class="devicon-html5-plain colored"></i> <span> HTML </span> </div>
                     <div class="skill"> <i class="devicon-css3-plain colored"></i> <span> CSS </span> </div>
+                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> English </span> </div>
                     <div class="skill"> <i class="devicon-javascript-plain colored"></i> <span> JavaScript </span></div>
                     <div class="skill"> <i class="devicon-mysql-plain colored"></i> <span> MySQL </span> </div>
                     <div class="skill"> <i class="devicon-microsoftsqlserver-plain colored"></i> <span> SQL </span> </div>
                     <div class="skill"> <i class="devicon-mariadb-plain colored"></i> <span> MariaDB </span> </div>
-                    <div class="skill"> <i class="fa-solid fa-language"></i> <span> English </span> </div>
                     <div class="skill"> <i class="fa-solid fa-language"></i> <span> Tagalog </span> </div>
                 </div>
                 
@@ -1147,7 +1201,7 @@
     <section class="contactme" id="contact">
         <h1>Contact me (Optional)</h1>
 
-        <form class="form" action="thanks.html" method="get">
+        <form class="form" action="exit.html" method="get">
 
             <div class="left">
                 <input type="text" placeholder="Full Name">
@@ -1181,6 +1235,16 @@
 
         memoryScenes.forEach((scene) => {
             memoryObserver.observe(scene);
+        });
+
+        const photos = document.querySelectorAll('.photo');
+
+        photos.forEach((photo) => {
+            photo.addEventListener('click', () => {
+                if (window.matchMedia('(hover: none)').matches) {
+                    photo.classList.toggle('show-desc');
+                }
+            });
         });
 
     </script>
